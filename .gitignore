@@ -3,6 +3,9 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Données téléchargées : ne pas versionner
+data/
+
 # C extensions
 *.so
 
